@@ -315,7 +315,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Important Notice**: This platform is a mental health support tool and cannot replace professional medical diagnosis and treatment.
 
 If you are having suicidal thoughts or are in crisis, please immediately:
-- Call emergency services (US: 988, UK: 116 123, International: local emergency number)
+- Call emergency services (US: 988, UK: 999 or 112, International: local emergency number)
 - Go to the nearest emergency room
 - Contact your mental health professional
 

@@ -5675,3 +5675,19 @@ ERROR 2025-11-29 14:43:41,631 basehttp 28208 10704 "GET /api/v1/interventions/ H
 INFO 2025-11-29 14:43:49,785 basehttp 28208 19072 "GET /api/v1/assessments/history/ HTTP/1.1" 200 6397
 INFO 2025-11-29 14:47:14,292 basehttp 28208 13804 "GET /api/v1/assessments/history/ HTTP/1.1" 200 6397
 INFO 2025-11-29 14:47:54,589 basehttp 28208 11360 "GET /api/v1/assessments/history/ HTTP/1.1" 200 6397
+WARNING 2025-11-29 15:03:21,792 log 28208 1788 Not Found: /sse
+WARNING 2025-11-29 15:03:21,793 basehttp 28208 1788 "POST /sse HTTP/1.1" 404 4937
+INFO 2025-11-29 15:03:21,793 basehttp 28208 1788 - Broken pipe from ('127.0.0.1', 56370)
+WARNING 2025-11-29 15:03:23,085 log 28208 25324 Not Found: /.well-known/oauth-protected-resource
+WARNING 2025-11-29 15:03:23,086 basehttp 28208 25324 "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 5035
+INFO 2025-11-29 15:03:23,086 basehttp 28208 25324 - Broken pipe from ('127.0.0.1', 52520)
+WARNING 2025-11-29 15:03:23,091 log 28208 27148 Not Found: /register
+WARNING 2025-11-29 15:03:23,092 basehttp 28208 27148 "POST /register HTTP/1.1" 404 4952
+WARNING 2025-11-29 15:03:23,096 log 28208 27148 Not Found: /sse
+WARNING 2025-11-29 15:03:23,097 basehttp 28208 27148 "GET /sse HTTP/1.1" 404 4936
+INFO 2025-11-29 15:03:23,097 basehttp 28208 27148 - Broken pipe from ('127.0.0.1', 52522)
+WARNING 2025-11-29 15:03:23,139 log 28208 18924 Not Found: /.well-known/oauth-protected-resource
+WARNING 2025-11-29 15:03:23,140 basehttp 28208 18924 "GET /.well-known/oauth-protected-resource HTTP/1.1" 404 5035
+INFO 2025-11-29 15:03:23,140 basehttp 28208 18924 - Broken pipe from ('127.0.0.1', 52526)
+WARNING 2025-11-29 15:03:23,145 log 28208 23904 Not Found: /register
+WARNING 2025-11-29 15:03:23,146 basehttp 28208 23904 "POST /register HTTP/1.1" 404 4952
