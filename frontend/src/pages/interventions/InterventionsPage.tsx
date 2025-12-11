@@ -499,6 +499,31 @@ export default function InterventionsPage() {
         </CardContent>
       </Card>
 
+      {/* Mind Reprogramming Therapy Card */}
+      <Card className="bg-gradient-to-r from-purple-50 to-pink-50 border-purple-200">
+        <CardContent className="p-6">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-4">
+              <div className="p-3 rounded-full bg-purple-100">
+                <Brain className="h-8 w-8 text-purple-600" />
+              </div>
+              <div>
+                <h2 className="text-lg font-semibold text-purple-900">Mind Reprogramming Therapy</h2>
+                <p className="text-sm text-purple-700">
+                  Rewire your brain using RAS neuroscience, 5 Second Rule, and visualization techniques
+                </p>
+              </div>
+            </div>
+            <Link to="/interventions/mind-reprogramming">
+              <Button className="bg-purple-600 hover:bg-purple-700">
+                Start Training
+                <ChevronRight className="h-4 w-4 ml-2" />
+              </Button>
+            </Link>
+          </div>
+        </CardContent>
+      </Card>
+
       {/* Categories - Order: CBT, Grounding, Breathing, Meditation, Sport, Nutrition */}
       <div className="grid grid-cols-2 md:grid-cols-6 gap-4">
         {/* Built-in categories first */}

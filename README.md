@@ -24,11 +24,18 @@
 - ✅ **Knowledge Base**: Comprehensive mental health education articles and resources
 
 ### Intervention Programs
-- ✅ **Personalized 4-Week Plans**: AI-generated intervention programs based on assessment results
-- ✅ **Cognitive Behavioral Therapy (CBT)**: Thought records, behavioral activation, cognitive restructuring
-- ✅ **Mindfulness & Breathing**: Guided meditation, diaphragmatic breathing, progressive muscle relaxation
-- ✅ **Nutrition Therapy**: Evidence-based dietary recommendations for mental health (Omega-3, probiotics, anti-inflammatory foods)
-- ✅ **Exercise Therapy**: Structured physical activity programs (aerobic, yoga, strength training)
+- ✅ **Personalized 4-Week Plans**: AI-generated programs based on assessment results
+- ✅ **Cognitive Behavioral Therapy (CBT)**: Thought records, cognitive restructuring
+- ✅ **Mindfulness & Relaxation**: Breathing exercises, meditation, grounding techniques
+- ✅ **Nutrition Therapy**: Evidence-based dietary recommendations for mental health
+- ✅ **Exercise Therapy**: Physical activity programs with mental health benefits
+- ✅ **Mind Reprogramming Therapy**: Based on Mel Robbins' research
+  - RAS (Reticular Activating System) awareness and reprogramming
+  - 5 Second Rule interactive countdown timer
+  - Inner Critic identification and reframing
+  - High 5 Habit with streak tracking
+  - Visualization exercises (Future Self, Safe Place, Success Rehearsal)
+  - 21-Day Challenge program
 - ✅ **Emotion Journal**: Encrypted daily journaling with mood tracking
 - ✅ **Activity Timer**: Built-in timer for guided exercises with progress tracking
 

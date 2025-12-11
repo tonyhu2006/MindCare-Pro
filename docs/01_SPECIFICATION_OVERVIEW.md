@@ -101,6 +101,15 @@ Create an **enterprise-grade, medical-level data management** mental health plat
 - **Strength Training**: Resistance exercise programs
 - **Activity Timer**: Built-in timer for guided workouts
 
+#### Mind Reprogramming Therapy (✅ NEW)
+- **RAS Awareness**: Education on Reticular Activating System and brain filtering
+- **Inner Critic Identification**: Recognize and reframe 6 negative self-talk patterns
+- **5 Second Rule**: Interactive countdown timer to break through hesitation
+- **RAS Reprogramming**: Evidence collection journal to train positive focus
+- **High 5 Habit**: Daily mirror ritual with affirmations and streak tracking
+- **Visualization Practice**: Guided mental imagery exercises (Future Self, Safe Place, Success Rehearsal)
+- **21-Day Challenge**: Progressive daily tasks to rewire neural pathways
+
 #### Emotion Journal
 - **Daily Entries**: Structured mood logging
 - **Free Writing**: Open-ended journaling
@@ -171,6 +180,7 @@ Create an **enterprise-grade, medical-level data management** mental health plat
 - `/interventions/my-plan` - Personalized 4-week plan
 - `/interventions/nutrition` - Nutrition therapy
 - `/interventions/exercise` - Exercise therapy
+- `/interventions/mind-reprogramming` - Mind Reprogramming Therapy (RAS, 5 Second Rule)
 
 ### Other
 - `/tracking` - Symptom tracking

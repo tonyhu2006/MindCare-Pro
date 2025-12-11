@@ -46,6 +46,9 @@ import ComprehensiveAssessmentPage from '@/pages/assessments/ComprehensiveAssess
 // Personalized Plan Page
 import PersonalizedPlanPage from '@/pages/interventions/PersonalizedPlanPage'
 
+// Mind Reprogramming Therapy Page
+import MindReprogrammingPage from '@/pages/interventions/MindReprogrammingPage'
+
 // Protected Route Component
 function ProtectedRoute({ children }: { children: React.ReactNode }) {
   const { isAuthenticated } = useAuthStore()
@@ -137,6 +140,9 @@ function App() {
           
           {/* Personalized Plan Route */}
           <Route path="/interventions/my-plan" element={<PersonalizedPlanPage />} />
+          
+          {/* Mind Reprogramming Therapy Route */}
+          <Route path="/interventions/mind-reprogramming" element={<MindReprogrammingPage />} />
         </Route>
 
         {/* Default redirect */}
